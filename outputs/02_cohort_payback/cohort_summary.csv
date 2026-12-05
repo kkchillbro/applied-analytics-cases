@@ -1,0 +1,4 @@
+cohort,acquired_customers,cac,observed_months,target_horizon_months,horizon_complete,first_payback_month,payback_status,cumulative_contribution_per_customer,net_after_acquisition_per_customer,still_above_cac_at_last_observation
+2026-03-01,180,600.0,6,6,True,3,observed,1071.0672,471.0672,True
+2026-07-01,160,800.0,5,6,False,4,observed,977.4653,177.4653,True
+2026-11-01,150,1000.0,1,6,False,,not_observed_within_available_window,295.1135,-704.8865,False

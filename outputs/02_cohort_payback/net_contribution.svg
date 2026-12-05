@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="295" viewBox="0 0 850 295">
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<text x="24" y="34" font-family="Arial" font-size="20" fill="#18334a">Observed contribution after acquisition costs</text>
+<text x="24" y="59" font-family="Arial" font-size="12" fill="#586c7a">SYNTHETIC DEMONSTRATION - not commercial results</text>
+<line x1="544.7230188569499" y1="80" x2="544.7230188569499" y2="270" stroke="#8495a0"/>
+<text x="24" y="112" font-family="Arial" font-size="13">2026-03-01 (6 months)</text>
+<rect x="544.72" y="90" width="190.28" height="30" fill="#187f83"/>
+<text x="745" y="112" font-family="Arial" font-size="12">471.07 RUB</text>
+<text x="24" y="167" font-family="Arial" font-size="13">2026-07-01 (5 months)</text>
+<rect x="544.72" y="145" width="71.68" height="30" fill="#187f83"/>
+<text x="745" y="167" font-family="Arial" font-size="12">177.47 RUB</text>
+<text x="24" y="222" font-family="Arial" font-size="13">2026-11-01 (1 months)</text>
+<rect x="260.00" y="200" width="284.72" height="30" fill="#b75252"/>
+<text x="745" y="222" font-family="Arial" font-size="12">-704.89 RUB</text>
+</svg>

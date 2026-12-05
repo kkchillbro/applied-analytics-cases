@@ -1,0 +1,49 @@
+{
+  "data_type": "synthetic",
+  "seed_outcomes": 65,
+  "seed_randomization": 64,
+  "followup": "one complete fixed campaign window for every assigned user",
+  "margin_contract": "35% of gross GMV minus discount, per-order variable cost and per-assigned-user contact cost",
+  "uncertainty": "Bootstrap independent users within each arm; segment intervals are exploratory and not multiplicity-adjusted",
+  "segments": [
+    {
+      "segment": "casual",
+      "assigned_treatment": 400,
+      "assigned_control": 400,
+      "buyers_treatment": 138,
+      "buyers_control": 110,
+      "incremental_gross_gmv_per_assigned_user": 10.81242499999999,
+      "incremental_margin_per_assigned_user": -3.0956512499999995,
+      "margin_ci_low_unadjusted": -6.857731593749998,
+      "margin_ci_high_unadjusted": 0.9720881249999789,
+      "incremental_margin_for_actual_treatment_arm": -1238.2604999999999,
+      "next_step": "validate in independent confirmatory holdout; no automatic rollout"
+    },
+    {
+      "segment": "dormant",
+      "assigned_treatment": 400,
+      "assigned_control": 400,
+      "buyers_treatment": 112,
+      "buyers_control": 52,
+      "incremental_gross_gmv_per_assigned_user": 30.05739999999999,
+      "incremental_margin_per_assigned_user": 4.330089999999999,
+      "margin_ci_low_unadjusted": 1.4126013437499987,
+      "margin_ci_high_unadjusted": 7.208815687499995,
+      "incremental_margin_for_actual_treatment_arm": 1732.0359999999998,
+      "next_step": "validate in independent confirmatory holdout; no automatic rollout"
+    },
+    {
+      "segment": "loyal",
+      "assigned_treatment": 400,
+      "assigned_control": 400,
+      "buyers_treatment": 232,
+      "buyers_control": 246,
+      "incremental_gross_gmv_per_assigned_user": -13.049125000000004,
+      "incremental_margin_per_assigned_user": -15.047193750000005,
+      "margin_ci_low_unadjusted": -19.438745281249997,
+      "margin_ci_high_unadjusted": -11.007898312500002,
+      "incremental_margin_for_actual_treatment_arm": -6018.877500000002,
+      "next_step": "validate in independent confirmatory holdout; no automatic rollout"
+    }
+  ]
+}

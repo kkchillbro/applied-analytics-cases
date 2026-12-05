@@ -1,0 +1,16 @@
+{
+  "data_type": "synthetic",
+  "seed": 81,
+  "lessons": 30,
+  "final_bh_flags": 3,
+  "injected_incidents": [
+    "L03",
+    "L08",
+    "L17"
+  ],
+  "missing_telemetry": [
+    "L30"
+  ],
+  "test_family": "One-sided final seven-day screen; all eligible lessons",
+  "daily_alerts": "Operational heuristics; repeated-look false-positive control is not claimed"
+}

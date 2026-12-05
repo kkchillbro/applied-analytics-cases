@@ -1,0 +1,46 @@
+{
+  "data_type": "synthetic",
+  "seed": 39,
+  "snapshot": "2026-12-01",
+  "cohorts": [
+    {
+      "cohort": "2026-03-01",
+      "acquired_customers": 180,
+      "cac": 600.0,
+      "observed_months": 6,
+      "target_horizon_months": 6,
+      "horizon_complete": true,
+      "first_payback_month": 3,
+      "payback_status": "observed",
+      "cumulative_contribution_per_customer": 1071.0672,
+      "net_after_acquisition_per_customer": 471.0672,
+      "still_above_cac_at_last_observation": true
+    },
+    {
+      "cohort": "2026-07-01",
+      "acquired_customers": 160,
+      "cac": 800.0,
+      "observed_months": 5,
+      "target_horizon_months": 6,
+      "horizon_complete": false,
+      "first_payback_month": 4,
+      "payback_status": "observed",
+      "cumulative_contribution_per_customer": 977.4653,
+      "net_after_acquisition_per_customer": 177.4653,
+      "still_above_cac_at_last_observation": true
+    },
+    {
+      "cohort": "2026-11-01",
+      "acquired_customers": 150,
+      "cac": 1000.0,
+      "observed_months": 1,
+      "target_horizon_months": 6,
+      "horizon_complete": false,
+      "first_payback_month": null,
+      "payback_status": "not_observed_within_available_window",
+      "cumulative_contribution_per_customer": 295.1135,
+      "net_after_acquisition_per_customer": -704.8865,
+      "still_above_cac_at_last_observation": false
+    }
+  ]
+}

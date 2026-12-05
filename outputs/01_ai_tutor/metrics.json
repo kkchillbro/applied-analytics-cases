@@ -1,0 +1,20 @@
+{
+  "data_type": "synthetic",
+  "seed": 72,
+  "n": 1800,
+  "treated": 832,
+  "matched_pairs": 566,
+  "unmatched_treated": 266,
+  "outside_common_support": 60,
+  "caliper_logit": 0.26112203434710723,
+  "known_simulated_effect_score_points": 3.0,
+  "naive_post_difference": 12.432191690544144,
+  "unmatched_did": 3.342099934642097,
+  "matched_did": 3.1500303276593296,
+  "placebo_pretrend_difference": -0.1499608040483956,
+  "fixed_matched_pair_bootstrap_ci": [
+    2.8111965845292493,
+    3.4703437221375477
+  ],
+  "ci_limit": "Conditional on fitted scores and fixed matches; not a full-pipeline matching CI. No claim of valid real-world ATT inference."
+}

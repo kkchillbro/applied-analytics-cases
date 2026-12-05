@@ -1,0 +1,4 @@
+segment,assigned_treatment,assigned_control,buyers_treatment,buyers_control,incremental_gross_gmv_per_assigned_user,incremental_margin_per_assigned_user,margin_ci_low_unadjusted,margin_ci_high_unadjusted,incremental_margin_for_actual_treatment_arm,next_step
+casual,400,400,138,110,10.81242499999999,-3.0956512499999995,-6.857731593749998,0.9720881249999789,-1238.2604999999999,validate in independent confirmatory holdout; no automatic rollout
+dormant,400,400,112,52,30.05739999999999,4.330089999999999,1.4126013437499987,7.208815687499995,1732.0359999999998,validate in independent confirmatory holdout; no automatic rollout
+loyal,400,400,232,246,-13.049125000000004,-15.047193750000005,-19.438745281249997,-11.007898312500002,-6018.877500000002,validate in independent confirmatory holdout; no automatic rollout
